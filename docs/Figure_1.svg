@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="420" viewBox="0 0 820 420" role="img" aria-label="Monotonic system generator workflow">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#333"/>
+    </marker>
+    <style>
+      .box { fill: #f7f9fc; stroke: #2c5282; stroke-width: 2; rx: 10; }
+      .title { font: 700 18px Arial, sans-serif; fill: #1a365d; }
+      .label { font: 14px Arial, sans-serif; fill: #222; text-anchor: middle; }
+      .small { font: 12px Arial, sans-serif; fill: #444; text-anchor: middle; }
+      .arrow { stroke: #333; stroke-width: 2; fill: none; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <text x="410" y="28" class="title" text-anchor="middle">Figure 1. MS generator workflow</text>
+
+  <rect x="30" y="60" width="170" height="70" class="box"/>
+  <text x="115" y="92" class="label">Problem</text>
+  <text x="115" y="112" class="small">Objectfeature matrix</text>
+
+  <rect x="240" y="60" width="170" height="70" class="box"/>
+  <text x="325" y="92" class="label">ESCF design</text>
+  <text x="325" y="112" class="small">Types IIII, Eq. (1)(5)</text>
+
+  <rect x="450" y="60" width="170" height="70" class="box"/>
+  <text x="535" y="92" class="label">MS construction</text>
+  <text x="535" y="112" class="small">Operators + base MS</text>
+
+  <rect x="660" y="60" width="130" height="70" class="box"/>
+  <text x="725" y="92" class="label">Core</text>
+  <text x="725" y="112" class="small">extraction</text>
+
+  <line x1="200" y1="95" x2="240" y2="95" class="arrow"/>
+  <line x1="410" y1="95" x2="450" y2="95" class="arrow"/>
+  <line x1="620" y1="95" x2="660" y2="95" class="arrow"/>
+
+  <rect x="120" y="190" width="580" height="90" class="box"/>
+  <text x="410" y="220" class="label">Software suite (interactive problem-solving scheme)</text>
+  <text x="410" y="242" class="small">Select problem type � build/choose ESCF � select core-extraction algorithm</text>
+  <text x="410" y="262" class="small">Internal parametrization: connection matrix A^(�), tuning coefficient � in Eq. (6)</text>
+
+  <line x1="725" y1="130" x2="725" y2="160" class="arrow"/>
+  <line x1="725" y1="160" x2="410" y2="160" class="arrow"/>
+  <line x1="410" y1="160" x2="410" y2="190" class="arrow"/>
+
+  <rect x="90" y="320" width="200" height="70" class="box"/>
+  <text x="190" y="350" class="label">Digit-image case</text>
+  <text x="190" y="370" class="small">Simultaneous matrix partitioning</text>
+
+  <rect x="310" y="320" width="200" height="70" class="box"/>
+  <text x="410" y="350" class="label">Cardiology case</text>
+  <text x="410" y="370" class="small">Patient stratification, g index</text>
+
+  <rect x="530" y="320" width="200" height="70" class="box"/>
+  <text x="630" y="350" class="label">Outputs</text>
+  <text x="630" y="370" class="small">Cores, associative patterns</text>
+
+  <line x1="410" y1="280" x2="190" y2="320" class="arrow"/>
+  <line x1="410" y1="280" x2="410" y2="320" class="arrow"/>
+  <line x1="410" y1="280" x2="630" y2="320" class="arrow"/>
+</svg>
